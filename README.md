@@ -23,7 +23,7 @@
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **Cloud Providers** | AWS (VPC, EC2, S3, IAM, CloudFormation, CloudWatch, ECS) |
+| **Cloud Providers** | AWS (VPC, EC2, S3, IAM, CloudFormation, CloudWatch, RDS, DynamoDB) |
 | **Infrastructure as Code** | Terraform, HCL, AWS CloudFormation |
 | **Languages & Scripting** | Python, Bash, Shell Scripting, SQL |
 | **OS & Environments** | Linux (Ubuntu, Amazon Linux), Git, GitHub |
